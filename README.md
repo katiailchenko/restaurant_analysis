@@ -1,6 +1,6 @@
 ## Restaurant Sales Analysis
 
-Sales analysis of an restaurant with Python, SQL and pandas. The data covers September 2015 to August 2019: 74,818 order lines and 445,058 in total revenue.
+Sales analysis of a restaurant with Python, SQL and pandas. The data covers September 2015 to August 2019: 74,818 order lines and 445,058 in total revenue.
 
 [Open the notebook in Colab](https://colab.research.google.com/drive/1V_dldTw_4tPBBEPEBVUZIzVGE0hJfGSw?usp=sharing)
 
@@ -20,7 +20,7 @@ The source is a SQLite database with 3 tables:
 
 I joined the 3 tables with SQL into one table and saved it as a CSV file.
 
-## Visualization
+## Key findings
 
 ### 1. Top-10 products by quantity
 
